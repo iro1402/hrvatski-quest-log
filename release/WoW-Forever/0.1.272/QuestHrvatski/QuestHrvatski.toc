@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Hrvatski Quest Log
+## Notes: Hrvatski prijevodi questova, HR/EN i lokalno prikupljanje tekstova.
+## Author: iro
+## Version: 0.1.272
+## OptionalDeps: DialogueUI
+## SavedVariables: QuestHrvatskiDB
+Data.lua
+Core.lua
+Greetings.lua
+UI.lua
+DialogueUI.lua

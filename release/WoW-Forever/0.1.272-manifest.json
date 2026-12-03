@@ -1,0 +1,15 @@
+{
+  "version": "0.1.272",
+  "game": "WoW Forever",
+  "interface": "16001",
+  "root_folder": "QuestHrvatski",
+  "sha256": {
+    "QuestHrvatski.toc": "4c8a9fd105721a1effae133bed68f59667083b06f816e6c64be25dae4822c492",
+    "Data.lua": "b01ca6111f2665f88315bf3644bec10d3efa5703350b795388ec2d17701cd33d",
+    "Core.lua": "5e04dbb112d2fbc9af0fe1cb3db9a72304b37c3705b1f3c9e186b65fee1dec90",
+    "Greetings.lua": "ac51a89f9468cbed6cee28d6c8ad8e8650dc78cc8e06197fc25223df0d483468",
+    "UI.lua": "ac4890a3cbb2e86921d18b10ca3838b9416af32ac9db1c109d2df7870f2ae642",
+    "DialogueUI.lua": "91902d173177328456015bba8904c03f5742545c2d4739dce56b4d0c947644f8",
+    "README.md": "cfdaf24b1ab50281617af03dae52ae7b456382ef46471d5a730f6b69f5cbcba9"
+  }
+}
